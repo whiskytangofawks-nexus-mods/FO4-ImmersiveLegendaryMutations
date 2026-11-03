@@ -1,0 +1,4 @@
+{"version":1,"steps":[
+{"copy":["Scripts","meshes","textures"]},
+{"compile":["ImmersiveLegendaryMutations.esp"]}
+]}

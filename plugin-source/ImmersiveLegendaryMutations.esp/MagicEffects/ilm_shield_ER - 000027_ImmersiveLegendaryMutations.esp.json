@@ -1,0 +1,41 @@
+{
+  "FormKey": "000027:ImmersiveLegendaryMutations.esp",
+  "VersionControl": 11628,
+  "EditorID": "ilm_shield_ER",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "GiveItem",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "lvlItemToAdd",
+            "Object": "000017:ImmersiveLegendaryMutations.esp"
+          }
+        ]
+      }
+    ]
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Bot Shield energy resist"
+  },
+  "Flags": [
+    "Recover",
+    "NoArea",
+    "FXPersist"
+  ],
+  "HitShader": "000025:ImmersiveLegendaryMutations.esp",
+  "Archetype": {
+    "MutagenObjectType": "MagicEffectPeakValueModArchetype",
+    "ActorValue": "0002EB:Fallout4.esm"
+  },
+  "CastType": "FireAndForget",
+  "DualCastScale": 1.0,
+  "CastingSoundLevel": "Normal",
+  "Sounds": [],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "DMG Resist"
+  }
+}

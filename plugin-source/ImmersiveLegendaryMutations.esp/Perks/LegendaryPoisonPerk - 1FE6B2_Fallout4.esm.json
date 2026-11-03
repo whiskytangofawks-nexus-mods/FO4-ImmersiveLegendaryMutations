@@ -1,0 +1,30 @@
+{
+  "FormKey": "1FE6B2:Fallout4.esm",
+  "MajorRecordFlagsRaw": 4,
+  "VersionControl": 11621,
+  "EditorID": "LegendaryPoisonPerk",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Poison Damage"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "NumRanks": 1,
+  "Effects": [
+    {
+      "MutagenObjectType": "PerkEntryPointSelectSpell",
+      "PerkEntryID": 3,
+      "EntryPoint": "ApplyCombatHitSpell",
+      "PerkConditionTabCount": 3,
+      "Spell": "1FE6B7:Fallout4.esm"
+    }
+  ],
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

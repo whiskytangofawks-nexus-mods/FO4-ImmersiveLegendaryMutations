@@ -1,0 +1,30 @@
+{
+  "FormKey": "00001B:ImmersiveLegendaryMutations.esp",
+  "MajorRecordFlagsRaw": 4,
+  "VersionControl": 11628,
+  "EditorID": "LegendaryFirePerk",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Fire Damage"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "NumRanks": 1,
+  "Effects": [
+    {
+      "MutagenObjectType": "PerkEntryPointSelectSpell",
+      "PerkEntryID": 3,
+      "EntryPoint": "ApplyCombatHitSpell",
+      "PerkConditionTabCount": 3,
+      "Spell": "00001A:ImmersiveLegendaryMutations.esp"
+    }
+  ],
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

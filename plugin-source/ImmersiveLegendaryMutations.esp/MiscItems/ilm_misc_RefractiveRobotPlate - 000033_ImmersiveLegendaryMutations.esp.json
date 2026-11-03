@@ -1,0 +1,25 @@
+{
+  "FormKey": "000033:ImmersiveLegendaryMutations.esp",
+  "EditorID": "ilm_misc_RefractiveRobotPlate",
+  "ObjectBounds": {
+    "First": "-14, -11, 0",
+    "Second": "12, 10, 5"
+  },
+  "PreviewTransform": "248C91:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Refractive Plating"
+  },
+  "Model": {
+    "File": "Props\\Component\\Component_Glass.nif",
+    "Data": "0x0400000004000000000000000200000001000000348F592764647300083598C2EDE35F4464647300083598C2F30A8AA464647300083598C260EDF460646473001CDB88C5E01F30106267736D9C4BC008"
+  },
+  "Value": 2,
+  "Weight": 0.1,
+  "Components": [
+    {
+      "Component": "01FAA4:Fallout4.esm",
+      "Count": 1
+    }
+  ]
+}

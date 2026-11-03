@@ -1,0 +1,17 @@
+{
+  "FormKey": "000053:ImmersiveLegendaryMutations.esp",
+  "EditorID": "LLI_ContaminatedStimpak",
+  "MaxCount": 0,
+  "Flags": [
+    "UseAll"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "00004F:ImmersiveLegendaryMutations.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "FormKey": "000017:ImmersiveLegendaryMutations.esp",
+  "VersionControl": 11628,
+  "EditorID": "LLI_shield",
+  "MaxCount": 0,
+  "Flags": [
+    "UseAll"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000016:ImmersiveLegendaryMutations.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

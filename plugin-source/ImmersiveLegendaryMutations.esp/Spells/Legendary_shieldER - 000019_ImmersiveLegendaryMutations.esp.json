@@ -1,0 +1,24 @@
+{
+  "FormKey": "000019:ImmersiveLegendaryMutations.esp",
+  "VersionControl": 11628,
+  "EditorID": "Legendary_shieldER",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "ER shield Buff"
+  },
+  "EquipmentType": "013F44:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CastType": "FireAndForget",
+  "Effects": [
+    {
+      "BaseEffect": "000027:ImmersiveLegendaryMutations.esp",
+      "Data": {
+        "Magnitude": 1000.0,
+        "Duration": 9999
+      }
+    }
+  ]
+}

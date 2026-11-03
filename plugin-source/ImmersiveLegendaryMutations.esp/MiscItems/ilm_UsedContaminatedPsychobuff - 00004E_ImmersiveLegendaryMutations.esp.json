@@ -1,0 +1,25 @@
+{
+  "FormKey": "00004E:ImmersiveLegendaryMutations.esp",
+  "EditorID": "ilm_UsedContaminatedPsychobuff",
+  "ObjectBounds": {
+    "First": "-1, -4, 0",
+    "Second": "1, 3, 3"
+  },
+  "PreviewTransform": "248D5E:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Used Contaminated Psychobuff"
+  },
+  "Model": {
+    "File": "Props\\Pyscho.nif",
+    "Data": "0x04000000040000000000000002000000000000005E3859CA64647300B7D70CE187545FA964647300B7D70CE199BD8A4964647300B7D70CE1B92277AE646473001CDB88C5"
+  },
+  "Value": 5,
+  "Weight": 0.1,
+  "Components": [
+    {
+      "Component": "01FAB3:Fallout4.esm",
+      "Count": 1
+    }
+  ]
+}

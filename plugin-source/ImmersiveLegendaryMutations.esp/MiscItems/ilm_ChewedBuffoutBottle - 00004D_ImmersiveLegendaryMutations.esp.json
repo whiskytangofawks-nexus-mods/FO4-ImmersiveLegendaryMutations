@@ -1,0 +1,25 @@
+{
+  "FormKey": "00004D:ImmersiveLegendaryMutations.esp",
+  "EditorID": "ilm_ChewedBuffoutBottle",
+  "ObjectBounds": {
+    "First": "-1, -4, 0",
+    "Second": "1, 3, 3"
+  },
+  "PreviewTransform": "248889:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Chewed Contaminated Buffout Bottle"
+  },
+  "Model": {
+    "File": "Food005 [TRNS:00046B61]",
+    "Data": "0x0400000004000000000000000200000001000000EDB2BA4064647300B7D70CE134DEBC2364647300B7D70CE12A3769C364647300B7D70CE18515B03F646473001CDB88C5075F52096267736DAEEF2E19"
+  },
+  "Value": 5,
+  "Weight": 0.1,
+  "Components": [
+    {
+      "Component": "01FAB3:Fallout4.esm",
+      "Count": 1
+    }
+  ]
+}

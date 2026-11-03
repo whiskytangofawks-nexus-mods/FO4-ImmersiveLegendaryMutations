@@ -1,0 +1,25 @@
+{
+  "FormKey": "000032:ImmersiveLegendaryMutations.esp",
+  "EditorID": "ilm_misc_HardenedRobotPlate",
+  "ObjectBounds": {
+    "First": "-3, -13, 0",
+    "Second": "3, 13, 4"
+  },
+  "PreviewTransform": "248C8C:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Hardened Plating"
+  },
+  "Model": {
+    "File": "Props\\Component\\Component_Steel.nif",
+    "Data": "0x0400000004000000000000000200000000000000EE4975AF64647300B3D7BF2E372573CC64647300B3D7BF2E29CCA62C64647300B3D7BF2ED51B1E3C646473001CDB88C5"
+  },
+  "Value": 1,
+  "Weight": 0.2,
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 1
+    }
+  ]
+}

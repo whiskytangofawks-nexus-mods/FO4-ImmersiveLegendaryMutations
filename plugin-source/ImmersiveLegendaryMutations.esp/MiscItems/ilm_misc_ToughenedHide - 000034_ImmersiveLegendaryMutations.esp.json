@@ -1,0 +1,29 @@
+{
+  "FormKey": "000034:ImmersiveLegendaryMutations.esp",
+  "EditorID": "ilm_misc_ToughenedHide",
+  "ObjectBounds": {
+    "First": "-5, -13, 0",
+    "Second": "5, 14, 10"
+  },
+  "PreviewTransform": "0276A8:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Toughened Hide"
+  },
+  "Model": {
+    "File": "SetDressing\\Hides\\MoleratHide.nif",
+    "Data": "0x040000000400000000000000020000000100000055ADD8DA646473002480BEDA8CC1DEB9646473002480BEDA92280B59646473002480BEDA0F2C2A00646473001CDB88C5681720A86267736D7F4F20BF"
+  },
+  "Value": 15,
+  "Weight": 0.5,
+  "Components": [
+    {
+      "Component": "01FA94:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FAAE:Fallout4.esm",
+      "Count": 2
+    }
+  ]
+}

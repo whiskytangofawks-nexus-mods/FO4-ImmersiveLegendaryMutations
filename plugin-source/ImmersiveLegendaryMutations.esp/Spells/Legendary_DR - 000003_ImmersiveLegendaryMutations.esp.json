@@ -1,0 +1,24 @@
+{
+  "FormKey": "000003:ImmersiveLegendaryMutations.esp",
+  "VersionControl": 11621,
+  "EditorID": "Legendary_DR",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "DR buff"
+  },
+  "EquipmentType": "013F44:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CastType": "FireAndForget",
+  "Effects": [
+    {
+      "BaseEffect": "00003F:ImmersiveLegendaryMutations.esp",
+      "Data": {
+        "Magnitude": 1000.0,
+        "Duration": 9999
+      }
+    }
+  ]
+}

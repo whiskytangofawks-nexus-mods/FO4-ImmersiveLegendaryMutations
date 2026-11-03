@@ -1,0 +1,17 @@
+{
+  "FormKey": "000037:ImmersiveLegendaryMutations.esp",
+  "EditorID": "LLI_robotRadioactive",
+  "MaxCount": 0,
+  "Flags": [
+    "UseAll"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000035:ImmersiveLegendaryMutations.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

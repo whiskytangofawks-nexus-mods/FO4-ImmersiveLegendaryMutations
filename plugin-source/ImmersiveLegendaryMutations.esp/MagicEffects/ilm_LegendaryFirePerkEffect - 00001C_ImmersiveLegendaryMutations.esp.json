@@ -1,0 +1,26 @@
+{
+  "FormKey": "00001C:ImmersiveLegendaryMutations.esp",
+  "VersionControl": 11628,
+  "EditorID": "ilm_LegendaryFirePerkEffect",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Fire Damage"
+  },
+  "Flags": [
+    "FXPersist"
+  ],
+  "HitShader": "000028:ImmersiveLegendaryMutations.esp",
+  "Archetype": {
+    "MutagenObjectType": "MagicEffectArchetype",
+    "Type": "Script"
+  },
+  "CastType": "FireAndForget",
+  "DualCastScale": 1.0,
+  "PerkToApply": "00001B:ImmersiveLegendaryMutations.esp",
+  "CastingSoundLevel": "Normal",
+  "Sounds": [],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  }
+}

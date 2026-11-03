@@ -1,0 +1,21 @@
+{
+  "FormKey": "00000A:ImmersiveLegendaryMutations.esp",
+  "VersionControl": 11621,
+  "EditorID": "Legendary_selfDestruct",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "self destruct"
+  },
+  "EquipmentType": "013F44:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CastType": "FireAndForget",
+  "Effects": [
+    {
+      "BaseEffect": "22642E:Fallout4.esm",
+      "Data": {}
+    }
+  ]
+}

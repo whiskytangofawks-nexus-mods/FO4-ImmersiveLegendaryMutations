@@ -1,0 +1,73 @@
+{
+  "FormKey": "000020:ImmersiveLegendaryMutations.esp",
+  "VersionControl": 11628,
+  "EditorID": "ilm_LegendaryEffects_human",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "AbLegendaryScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectListProperty",
+            "Name": "LegendaryPowerUps",
+            "Objects": [
+              {
+                "Name": "",
+                "Object": "000018:ImmersiveLegendaryMutations.esp"
+              },
+              {
+                "Name": "",
+                "Object": "000019:ImmersiveLegendaryMutations.esp"
+              },
+              {
+                "Name": "",
+                "Object": "000801:ImmersiveLegendaryMutations.esp"
+              },
+              {
+                "Name": "",
+                "Object": "000005:ImmersiveLegendaryMutations.esp"
+              },
+              {
+                "Name": "",
+                "Object": "00080B:ImmersiveLegendaryMutations.esp"
+              },
+              {
+                "Name": "",
+                "Object": "000049:ImmersiveLegendaryMutations.esp"
+              }
+            ]
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Health",
+            "Object": "0002D4:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "PoweredUp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "PowerUpSound",
+            "Object": "214B82:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "default legendary effects"
+  },
+  "Archetype": {
+    "MutagenObjectType": "MagicEffectArchetype",
+    "Type": "Script"
+  },
+  "DualCastScale": 1.0,
+  "CastingSoundLevel": "Normal",
+  "Sounds": [],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  }
+}

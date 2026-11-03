@@ -1,0 +1,22 @@
+{
+  "FormKey": "00080E:ImmersiveLegendaryMutations.esp",
+  "EditorID": "ilm_GlandTech",
+  "ObjectBounds": {
+    "First": "-1, -3, -4",
+    "Second": "1, 3, 4"
+  },
+  "PreviewTransform": "2488FB:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Cybernetic Mirelurk Cloak Gland"
+  },
+  "Model": {
+    "File": "Props\\Quest\\CyberneticBrainImplant01.nif",
+    "Data": "0x04000000040000000000000002000000010000001FB1B922646473002D429520C6DDBF41646473002D429520D8346AA1646473002D4295200F2C2A00646473001CDB88C5EAC6E1AC6267736DE4A7F124"
+  },
+  "Keywords": [
+    "0E9447:Fallout4.esm"
+  ],
+  "Value": 250,
+  "Weight": 1.0
+}

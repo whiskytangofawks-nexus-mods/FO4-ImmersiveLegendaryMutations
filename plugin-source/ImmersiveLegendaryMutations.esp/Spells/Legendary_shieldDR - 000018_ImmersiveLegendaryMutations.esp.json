@@ -1,0 +1,24 @@
+{
+  "FormKey": "000018:ImmersiveLegendaryMutations.esp",
+  "VersionControl": 11628,
+  "EditorID": "Legendary_shieldDR",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "DR shield buff"
+  },
+  "EquipmentType": "013F44:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CastType": "FireAndForget",
+  "Effects": [
+    {
+      "BaseEffect": "000026:ImmersiveLegendaryMutations.esp",
+      "Data": {
+        "Magnitude": 1000.0,
+        "Duration": 9999
+      }
+    }
+  ]
+}

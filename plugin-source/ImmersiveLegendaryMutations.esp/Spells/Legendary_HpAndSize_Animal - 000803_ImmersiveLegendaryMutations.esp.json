@@ -1,0 +1,23 @@
+{
+  "FormKey": "000803:ImmersiveLegendaryMutations.esp",
+  "EditorID": "Legendary_HpAndSize_Animal",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "hp buff"
+  },
+  "EquipmentType": "013F44:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CastType": "FireAndForget",
+  "Effects": [
+    {
+      "BaseEffect": "00004C:ImmersiveLegendaryMutations.esp",
+      "Data": {
+        "Magnitude": 10.0,
+        "Duration": 6
+      }
+    }
+  ]
+}

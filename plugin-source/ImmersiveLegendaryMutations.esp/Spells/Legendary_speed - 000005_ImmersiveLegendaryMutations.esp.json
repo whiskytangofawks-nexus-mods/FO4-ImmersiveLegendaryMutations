@@ -1,0 +1,23 @@
+{
+  "FormKey": "000005:ImmersiveLegendaryMutations.esp",
+  "VersionControl": 11621,
+  "EditorID": "Legendary_speed",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "speed"
+  },
+  "EquipmentType": "013F44:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CastType": "FireAndForget",
+  "Effects": [
+    {
+      "BaseEffect": "000009:ImmersiveLegendaryMutations.esp",
+      "Data": {
+        "Duration": 9999
+      }
+    }
+  ]
+}

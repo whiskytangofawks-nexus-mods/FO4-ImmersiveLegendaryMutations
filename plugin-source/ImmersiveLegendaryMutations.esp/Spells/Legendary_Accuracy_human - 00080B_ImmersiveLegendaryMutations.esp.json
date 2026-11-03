@@ -1,0 +1,22 @@
+{
+  "FormKey": "00080B:ImmersiveLegendaryMutations.esp",
+  "EditorID": "Legendary_Accuracy_human",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Accuracy"
+  },
+  "EquipmentType": "013F44:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CastType": "FireAndForget",
+  "Effects": [
+    {
+      "BaseEffect": "1FE6B9:Fallout4.esm",
+      "Data": {
+        "Duration": 9999
+      }
+    }
+  ]
+}

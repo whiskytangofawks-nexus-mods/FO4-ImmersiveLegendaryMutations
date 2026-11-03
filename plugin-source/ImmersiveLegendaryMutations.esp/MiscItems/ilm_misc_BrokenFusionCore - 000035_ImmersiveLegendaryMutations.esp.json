@@ -1,0 +1,25 @@
+{
+  "FormKey": "000035:ImmersiveLegendaryMutations.esp",
+  "EditorID": "ilm_misc_BrokenFusionCore",
+  "ObjectBounds": {
+    "First": "-2, -7, -2",
+    "Second": "2, 7, 2"
+  },
+  "PreviewTransform": "1F97CF:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Cracked Fusion Core"
+  },
+  "Model": {
+    "File": "Ammo\\FusionCore\\FusionCore.nif",
+    "Data": "0x0400000004000000000000000200000001000000C22CCB0A646473002025C2DF1B40CD69646473002025C2DF05A91889646473002025C2DF0F2C2A00646473001CDB88C5EF7156E36267736D78B8D4F1"
+  },
+  "Value": 25,
+  "Weight": 4.0,
+  "Components": [
+    {
+      "Component": "01FAB3:Fallout4.esm",
+      "Count": 2
+    }
+  ]
+}

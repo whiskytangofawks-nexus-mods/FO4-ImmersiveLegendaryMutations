@@ -1,0 +1,25 @@
+{
+  "FormKey": "000030:ImmersiveLegendaryMutations.esp",
+  "EditorID": "ilm_RefractiveScales",
+  "ObjectBounds": {
+    "First": "-7, -11, 0",
+    "Second": "8, 5, 4"
+  },
+  "PreviewTransform": "248C91:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Reflective Scales"
+  },
+  "Model": {
+    "File": "Props\\Component\\Component_Crystal.nif",
+    "Data": "0x04000000040000000000000002000000010000008E41EF7164647300083598C2572DE91264647300083598C249C43CF264647300083598C2D38C12DF646473001CDB88C58D6F69FE6267736DEB664333"
+  },
+  "Value": 4,
+  "Weight": 0.2,
+  "Components": [
+    {
+      "Component": "01FA9F:Fallout4.esm",
+      "Count": 1
+    }
+  ]
+}

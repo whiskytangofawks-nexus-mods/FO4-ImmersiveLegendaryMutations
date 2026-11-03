@@ -1,0 +1,14 @@
+{
+  "FormKey": "00002D:ImmersiveLegendaryMutations.esp",
+  "VersionControl": 11628,
+  "EditorID": "ilm_actorLevel",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "DefaultValue": 0.0,
+  "Flags": [
+    "DefaultToZero"
+  ],
+  "Type": "Variable"
+}

@@ -1,0 +1,17 @@
+{
+  "FormKey": "000047:ImmersiveLegendaryMutations.esp",
+  "EditorID": "LLI_AccuracyEyeball",
+  "MaxCount": 0,
+  "Flags": [
+    "UseAll"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000045:ImmersiveLegendaryMutations.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

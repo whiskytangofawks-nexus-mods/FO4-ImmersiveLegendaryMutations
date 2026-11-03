@@ -1,0 +1,42 @@
+{
+  "FormKey": "000807:ImmersiveLegendaryMutations.esp",
+  "EditorID": "ilm_RestoreHealthScaled",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "setLevelAV",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ilm_actorLevel",
+            "Object": "00002D:ImmersiveLegendaryMutations.esp"
+          }
+        ]
+      }
+    ]
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Restore Health"
+  },
+  "Keywords": [
+    "00002F:ImmersiveLegendaryMutations.esp"
+  ],
+  "Flags": [
+    "NoHitEvent",
+    "HideInUI",
+    "NoHitEffect"
+  ],
+  "Archetype": {
+    "MutagenObjectType": "MagicEffectArchetype",
+    "ActorValue": "0002D4:Fallout4.esm"
+  },
+  "DualCastScale": 1.0,
+  "PerkToApply": "00002E:ImmersiveLegendaryMutations.esp",
+  "CastingSoundLevel": "Normal",
+  "Sounds": [],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "HP"
+  }
+}

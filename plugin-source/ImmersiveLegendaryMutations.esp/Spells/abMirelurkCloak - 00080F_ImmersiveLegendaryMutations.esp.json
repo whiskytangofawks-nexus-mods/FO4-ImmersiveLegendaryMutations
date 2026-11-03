@@ -1,0 +1,46 @@
+{
+  "FormKey": "00080F:ImmersiveLegendaryMutations.esp",
+  "EditorID": "abMirelurkCloak",
+  "EquipmentType": "013F44:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Type": "Ability",
+  "Effects": [
+    {
+      "BaseEffect": "04AB43:Fallout4.esm",
+      "Data": {
+        "Area": 15
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "NotEqualTo",
+          "Unknown1": "0x128136",
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "Function": "GetCombatState"
+          }
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Unknown1": "0x128136",
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "Function": "GetValue",
+            "ParameterOneRecord": "1E4504:Fallout4.esm",
+            "ParameterOneNumber": 1983748
+          }
+        }
+      ]
+    },
+    {
+      "BaseEffect": "1E4503:Fallout4.esm",
+      "Data": {
+        "Area": 15
+      }
+    }
+  ]
+}

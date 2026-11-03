@@ -1,0 +1,23 @@
+{
+  "FormKey": "00080D:ImmersiveLegendaryMutations.esp",
+  "EditorID": "ilm_RestoreHealthStimpakClone",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Restore Health"
+  },
+  "Keywords": [
+    "04C948:Fallout4.esm"
+  ],
+  "Archetype": {
+    "MutagenObjectType": "MagicEffectArchetype",
+    "Type": "Stimpack"
+  },
+  "CastType": "FireAndForget",
+  "DualCastScale": 1.0,
+  "CastingSoundLevel": "Normal",
+  "Sounds": [],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "HP"
+  }
+}

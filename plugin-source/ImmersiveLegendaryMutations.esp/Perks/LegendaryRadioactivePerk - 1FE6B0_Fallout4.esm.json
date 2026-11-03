@@ -1,0 +1,49 @@
+{
+  "FormKey": "1FE6B0:Fallout4.esm",
+  "MajorRecordFlagsRaw": 4,
+  "VersionControl": 11621,
+  "EditorID": "LegendaryRadioactivePerk",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Radioactive Damage"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "NumRanks": 1,
+  "Effects": [
+    {
+      "MutagenObjectType": "PerkEntryPointModifyValue",
+      "Conditions": [
+        {
+          "RunOnTabIndex": 2,
+          "Conditions": [
+            {
+              "MutagenObjectType": "ConditionFloat",
+              "Unknown1": "0x128136",
+              "ComparisonValue": 1.0,
+              "Data": {
+                "MutagenObjectType": "FunctionConditionData",
+                "Function": "EPIsDamageType",
+                "ParameterOneRecord": "060A85:Fallout4.esm",
+                "ParameterOneNumber": 395909
+              }
+            }
+          ]
+        }
+      ],
+      "PerkEntryID": 1,
+      "EntryPoint": "ModTypedWeaponAttackDamage",
+      "PerkConditionTabCount": 4,
+      "Modification": "Multiply",
+      "Value": 10.0
+    }
+  ],
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

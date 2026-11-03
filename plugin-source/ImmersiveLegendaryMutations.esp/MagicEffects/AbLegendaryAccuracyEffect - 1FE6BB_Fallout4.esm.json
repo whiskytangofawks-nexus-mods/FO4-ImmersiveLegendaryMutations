@@ -1,0 +1,57 @@
+{
+  "FormKey": "1FE6BB:Fallout4.esm",
+  "EditorID": "AbLegendaryAccuracyEffect",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "AbLegendaryScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "LegendaryPowerUp",
+            "Object": "1FE6BA:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "LegendaryPowerUpMsg",
+            "Object": "1FA247:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "PowerUpSound",
+            "Object": "214B82:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Health",
+            "Object": "0002D4:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptFloatProperty",
+            "Name": "HealthThreshhold",
+            "Data": 0.5
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "PoweredUp"
+          }
+        ]
+      }
+    ]
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Legendary Accuracy"
+  },
+  "Archetype": {
+    "MutagenObjectType": "MagicEffectArchetype",
+    "Type": "Script"
+  },
+  "DualCastScale": 1.0,
+  "CastingSoundLevel": "Normal",
+  "Sounds": [],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  }
+}

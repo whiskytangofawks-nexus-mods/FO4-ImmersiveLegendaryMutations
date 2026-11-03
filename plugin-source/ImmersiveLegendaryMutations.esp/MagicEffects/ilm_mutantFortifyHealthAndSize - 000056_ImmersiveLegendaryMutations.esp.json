@@ -1,0 +1,66 @@
+{
+  "FormKey": "000056:ImmersiveLegendaryMutations.esp",
+  "EditorID": "ilm_mutantFortifyHealthAndSize",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "GiveItem",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "lvlItemToAdd",
+            "Object": "000052:ImmersiveLegendaryMutations.esp"
+          }
+        ]
+      },
+      {
+        "Name": "setNpcScale",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptFloatProperty",
+            "Name": "finalScale",
+            "Data": 1.5
+          },
+          {
+            "MutagenObjectType": "ScriptFloatProperty",
+            "Name": "secondsDelay",
+            "Data": 1.0
+          },
+          {
+            "MutagenObjectType": "ScriptFloatProperty",
+            "Name": "stepSize",
+            "Data": 0.1
+          }
+        ]
+      }
+    ]
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Fortify Health And Size"
+  },
+  "Archetype": {
+    "MutagenObjectType": "MagicEffectArchetype",
+    "Type": "Stimpack"
+  },
+  "CastType": "FireAndForget",
+  "DualCastScale": 1.0,
+  "CastingSoundLevel": "Normal",
+  "Sounds": [],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Max HP"
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Unknown1": "0x000000",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetIsRace",
+        "ParameterOneRecord": "04716C:Fallout4.esm",
+        "ParameterOneNumber": 291180
+      }
+    }
+  ]
+}

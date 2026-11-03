@@ -1,0 +1,36 @@
+{
+  "FormKey": "000016:ImmersiveLegendaryMutations.esp",
+  "VersionControl": 11628,
+  "EditorID": "ilm_Junk_BrokenPrototype",
+  "ObjectBounds": {
+    "First": "-6, -13, 0",
+    "Second": "6, 5, 23"
+  },
+  "PreviewTransform": "1F97CF:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Burnt Out Assaultron Shield"
+  },
+  "Model": {
+    "File": "Props\\StealthBoy01.nif",
+    "Data": "0x04000000080000000000000004000000010000005B5856E164647300B7D70CE18234508264647300B7D70CE19EFE90E264647300F327E1B54792968164647300F327E1B58017450264647300F327E1B50F2C2A00646473001CDB88C59CDD856264647300B7D70CE1D000F877646473001CDB88C562290FA86267736DAEEF2E19"
+  },
+  "PickUpSound": "034921:Fallout4.esm",
+  "PutDownSound": "03C7B9:Fallout4.esm",
+  "Value": 5,
+  "Weight": 5.0,
+  "Components": [
+    {
+      "Component": "01FAA0:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FA9B:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "03D294:Fallout4.esm",
+      "Count": 2
+    }
+  ]
+}

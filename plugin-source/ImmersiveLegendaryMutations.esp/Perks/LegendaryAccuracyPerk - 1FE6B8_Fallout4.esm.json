@@ -1,0 +1,38 @@
+{
+  "FormKey": "1FE6B8:Fallout4.esm",
+  "MajorRecordFlagsRaw": 4,
+  "VersionControl": 11621,
+  "EditorID": "LegendaryAccuracyPerk",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Accuracy"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "NumRanks": 1,
+  "Effects": [
+    {
+      "MutagenObjectType": "PerkEntryPointModifyValue",
+      "PerkEntryID": 5,
+      "EntryPoint": "ModWeaponAttackDamage",
+      "PerkConditionTabCount": 3,
+      "Modification": "Multiply",
+      "Value": 1.5
+    },
+    {
+      "MutagenObjectType": "PerkEntryPointModifyValue",
+      "PerkEntryID": 4,
+      "EntryPoint": "ModConeoffireMult",
+      "PerkConditionTabCount": 2,
+      "Value": 0.0
+    }
+  ],
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

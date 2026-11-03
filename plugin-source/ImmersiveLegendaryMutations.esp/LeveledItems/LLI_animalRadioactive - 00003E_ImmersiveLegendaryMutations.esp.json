@@ -1,0 +1,17 @@
+{
+  "FormKey": "00003E:ImmersiveLegendaryMutations.esp",
+  "EditorID": "LLI_animalRadioactive",
+  "MaxCount": 0,
+  "Flags": [
+    "UseAll"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "069086:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

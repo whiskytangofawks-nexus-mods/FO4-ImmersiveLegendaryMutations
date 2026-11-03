@@ -1,0 +1,47 @@
+{
+  "FormKey": "000008:ImmersiveLegendaryMutations.esp",
+  "MajorRecordFlagsRaw": 4,
+  "VersionControl": 11621,
+  "EditorID": "Legendary_DodgePerk",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "NumRanks": 1,
+  "Hidden": true,
+  "Effects": [
+    {
+      "MutagenObjectType": "PerkAbilityEffect",
+      "Ability": "000029:ImmersiveLegendaryMutations.esp"
+    },
+    {
+      "MutagenObjectType": "PerkEntryPointModifyValue",
+      "Conditions": [
+        {
+          "Conditions": [
+            {
+              "MutagenObjectType": "ConditionFloat",
+              "Unknown1": "0x128136",
+              "ComparisonValue": 1.0,
+              "Data": {
+                "MutagenObjectType": "FunctionConditionData",
+                "Function": "IsMoving"
+              }
+            }
+          ]
+        }
+      ],
+      "PerkEntryID": 1,
+      "EntryPoint": "ModIncomingWeaponDamage",
+      "PerkConditionTabCount": 3,
+      "Modification": "Multiply",
+      "Value": 0.25
+    }
+  ],
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

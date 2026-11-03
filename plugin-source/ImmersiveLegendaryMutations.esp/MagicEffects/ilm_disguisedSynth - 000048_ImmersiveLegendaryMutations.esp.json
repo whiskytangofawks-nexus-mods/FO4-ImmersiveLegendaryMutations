@@ -1,0 +1,40 @@
+{
+  "FormKey": "000048:ImmersiveLegendaryMutations.esp",
+  "EditorID": "ilm_disguisedSynth",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "GiveItem",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "lvlItemToAdd",
+            "Object": "000046:ImmersiveLegendaryMutations.esp"
+          }
+        ]
+      }
+    ]
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Disguised Synth"
+  },
+  "Flags": [
+    "NoDuration",
+    "NoMagnitude",
+    "NoArea",
+    "FXPersist"
+  ],
+  "Archetype": {
+    "MutagenObjectType": "MagicEffectArchetype",
+    "Type": "Script"
+  },
+  "CastType": "FireAndForget",
+  "DualCastScale": 1.0,
+  "CastingSoundLevel": "Normal",
+  "Sounds": [],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  }
+}

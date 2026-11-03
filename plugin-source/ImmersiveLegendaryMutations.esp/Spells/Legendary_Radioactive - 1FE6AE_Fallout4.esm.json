@@ -1,0 +1,56 @@
+{
+  "FormKey": "1FE6AE:Fallout4.esm",
+  "VersionControl": 11621,
+  "EditorID": "Legendary_Radioactive",
+  "Version2": 5,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Radioactive"
+  },
+  "EquipmentType": "013F44:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CastType": "FireAndForget",
+  "Effects": [
+    {
+      "BaseEffect": "000043:ImmersiveLegendaryMutations.esp",
+      "Data": {
+        "Magnitude": 1000.0,
+        "Duration": 9999
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Unknown1": "0x128136",
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "Function": "HasKeyword",
+            "ParameterOneRecord": "02CB73:Fallout4.esm",
+            "ParameterOneNumber": 183155
+          }
+        }
+      ]
+    },
+    {
+      "BaseEffect": "000044:ImmersiveLegendaryMutations.esp",
+      "Data": {
+        "Duration": 9999
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Unknown1": "0x128136",
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "Function": "HasKeyword",
+            "ParameterOneRecord": "02CB73:Fallout4.esm",
+            "ParameterOneNumber": 183155
+          }
+        }
+      ]
+    }
+  ]
+}

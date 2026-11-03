@@ -1,0 +1,17 @@
+{
+  "FormKey": "00081B:ImmersiveLegendaryMutations.esp",
+  "EditorID": "LLI_missleLauncher",
+  "MaxCount": 0,
+  "Flags": [
+    "UseAll"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "03F6F8:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

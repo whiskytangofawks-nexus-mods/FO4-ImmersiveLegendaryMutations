@@ -1,0 +1,23 @@
+{
+  "FormKey": "000023:ImmersiveLegendaryMutations.esp",
+  "VersionControl": 11628,
+  "EditorID": "Legendary_Firey",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Firey"
+  },
+  "EquipmentType": "013F44:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CastType": "FireAndForget",
+  "Effects": [
+    {
+      "BaseEffect": "00001C:ImmersiveLegendaryMutations.esp",
+      "Data": {
+        "Duration": 900
+      }
+    }
+  ]
+}

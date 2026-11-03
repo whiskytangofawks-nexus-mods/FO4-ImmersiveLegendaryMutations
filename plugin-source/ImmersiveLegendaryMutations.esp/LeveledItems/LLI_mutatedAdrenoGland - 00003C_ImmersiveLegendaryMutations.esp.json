@@ -1,0 +1,17 @@
+{
+  "FormKey": "00003C:ImmersiveLegendaryMutations.esp",
+  "EditorID": "LLI_mutatedAdrenoGland",
+  "MaxCount": 0,
+  "Flags": [
+    "UseAll"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000031:ImmersiveLegendaryMutations.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

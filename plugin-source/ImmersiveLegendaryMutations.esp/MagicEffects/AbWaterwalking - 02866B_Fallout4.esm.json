@@ -1,0 +1,27 @@
+{
+  "FormKey": "02866B:Fallout4.esm",
+  "VersionControl": 11621,
+  "EditorID": "AbWaterwalking",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Waterwalking"
+  },
+  "Flags": [
+    "Recover",
+    "NoMagnitude",
+    "NoArea",
+    "PowerAffectsDuration",
+    "NoHitEffect"
+  ],
+  "Archetype": {
+    "MutagenObjectType": "MagicEffectPeakValueModArchetype",
+    "ActorValue": "0002F7:Fallout4.esm"
+  },
+  "DualCastScale": 1.0,
+  "CastingSoundLevel": "Normal",
+  "Sounds": [],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Waterwalking"
+  }
+}

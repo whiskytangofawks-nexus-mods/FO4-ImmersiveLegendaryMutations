@@ -1,0 +1,42 @@
+{
+  "FormKey": "00003F:ImmersiveLegendaryMutations.esp",
+  "EditorID": "ilm_AnimalFortifyDamageResist",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "GiveItem",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "lvlItemToAdd",
+            "Object": "00003A:ImmersiveLegendaryMutations.esp"
+          }
+        ]
+      }
+    ]
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Fortify Damage Resistance"
+  },
+  "Flags": [
+    "Recover",
+    "NoArea",
+    "FXPersist",
+    "Painless",
+    "NoDeathDispel"
+  ],
+  "HitShader": "00000C:ImmersiveLegendaryMutations.esp",
+  "Archetype": {
+    "MutagenObjectType": "MagicEffectPeakValueModArchetype",
+    "ActorValue": "0002E3:Fallout4.esm"
+  },
+  "CastType": "FireAndForget",
+  "DualCastScale": 1.0,
+  "CastingSoundLevel": "Normal",
+  "Sounds": [],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "dr"
+  }
+}

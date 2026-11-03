@@ -1,0 +1,17 @@
+{
+  "FormKey": "00003D:ImmersiveLegendaryMutations.esp",
+  "EditorID": "LLI_mutatedPoisonGland",
+  "MaxCount": 0,
+  "Flags": [
+    "UseAll"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000036:ImmersiveLegendaryMutations.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

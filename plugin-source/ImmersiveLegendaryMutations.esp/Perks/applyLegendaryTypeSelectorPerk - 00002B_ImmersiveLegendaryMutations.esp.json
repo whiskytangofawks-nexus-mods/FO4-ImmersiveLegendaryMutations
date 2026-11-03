@@ -1,0 +1,24 @@
+{
+  "FormKey": "00002B:ImmersiveLegendaryMutations.esp",
+  "MajorRecordFlagsRaw": 4,
+  "VersionControl": 11628,
+  "EditorID": "applyLegendaryTypeSelectorPerk",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "NumRanks": 1,
+  "Hidden": true,
+  "Effects": [
+    {
+      "MutagenObjectType": "PerkAbilityEffect",
+      "Ability": "00002A:ImmersiveLegendaryMutations.esp"
+    }
+  ],
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

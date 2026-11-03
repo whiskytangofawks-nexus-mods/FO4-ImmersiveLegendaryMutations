@@ -1,0 +1,23 @@
+{
+  "FormKey": "1FE6B4:Fallout4.esm",
+  "VersionControl": 11621,
+  "EditorID": "Legendary_Poison",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Poison"
+  },
+  "EquipmentType": "013F44:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CastType": "FireAndForget",
+  "Effects": [
+    {
+      "BaseEffect": "1FE6B3:Fallout4.esm",
+      "Data": {
+        "Duration": 900
+      }
+    }
+  ]
+}

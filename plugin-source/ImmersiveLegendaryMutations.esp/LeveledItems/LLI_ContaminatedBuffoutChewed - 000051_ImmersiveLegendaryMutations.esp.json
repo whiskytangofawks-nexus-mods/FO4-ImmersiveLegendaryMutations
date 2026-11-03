@@ -1,0 +1,17 @@
+{
+  "FormKey": "000051:ImmersiveLegendaryMutations.esp",
+  "EditorID": "LLI_ContaminatedBuffoutChewed",
+  "MaxCount": 0,
+  "Flags": [
+    "UseAll"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "00004D:ImmersiveLegendaryMutations.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

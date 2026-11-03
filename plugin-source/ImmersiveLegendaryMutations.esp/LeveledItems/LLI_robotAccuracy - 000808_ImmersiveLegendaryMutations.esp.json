@@ -1,0 +1,24 @@
+{
+  "FormKey": "000808:ImmersiveLegendaryMutations.esp",
+  "EditorID": "LLI_robotAccuracy",
+  "MaxCount": 0,
+  "Flags": [
+    "UseAll"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0E7E71:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "154AD3:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "FormKey": "000046:ImmersiveLegendaryMutations.esp",
+  "EditorID": "LLI_humanSynthDisguise",
+  "MaxCount": 0,
+  "Flags": [
+    "UseAll"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0C1898:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0CFF74:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "1633CC:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

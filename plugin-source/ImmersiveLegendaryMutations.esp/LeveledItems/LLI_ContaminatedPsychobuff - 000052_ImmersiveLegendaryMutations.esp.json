@@ -1,0 +1,17 @@
+{
+  "FormKey": "000052:ImmersiveLegendaryMutations.esp",
+  "EditorID": "LLI_ContaminatedPsychobuff",
+  "MaxCount": 0,
+  "Flags": [
+    "UseAll"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "00004E:ImmersiveLegendaryMutations.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

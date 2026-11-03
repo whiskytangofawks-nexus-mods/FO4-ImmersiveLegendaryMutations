@@ -1,0 +1,67 @@
+{
+  "FormKey": "000800:ImmersiveLegendaryMutations.esp",
+  "EditorID": "Legendary_healing_animal",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "healing"
+  },
+  "EquipmentType": "013F44:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CastType": "FireAndForget",
+  "Effects": [
+    {
+      "BaseEffect": "00004A:ImmersiveLegendaryMutations.esp",
+      "Data": {
+        "Duration": 9999
+      }
+    },
+    {
+      "BaseEffect": "000807:ImmersiveLegendaryMutations.esp",
+      "Data": {
+        "Magnitude": 1.0,
+        "Duration": 9999
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "LessThanOrEqualTo",
+          "Unknown1": "0x000000",
+          "ComparisonValue": 0.66,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "Function": "GetHealthPercentage"
+          }
+        }
+      ]
+    },
+    {
+      "BaseEffect": "000807:ImmersiveLegendaryMutations.esp",
+      "Data": {
+        "Magnitude": 1.0,
+        "Duration": 9999
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "LessThanOrEqualTo",
+          "Unknown1": "0x000000",
+          "ComparisonValue": 0.33,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "Function": "GetHealthPercentage"
+          }
+        }
+      ]
+    },
+    {
+      "BaseEffect": "00080D:ImmersiveLegendaryMutations.esp",
+      "Data": {
+        "Magnitude": 6.0,
+        "Duration": 5
+      }
+    }
+  ]
+}

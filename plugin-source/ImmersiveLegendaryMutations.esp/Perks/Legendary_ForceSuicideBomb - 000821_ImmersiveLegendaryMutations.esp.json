@@ -1,0 +1,43 @@
+{
+  "FormKey": "000821:ImmersiveLegendaryMutations.esp",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "Legendary_ForceSuicideBomb",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "NumRanks": 1,
+  "Hidden": true,
+  "Effects": [
+    {
+      "MutagenObjectType": "PerkEntryPointModifyValue",
+      "Conditions": [
+        {
+          "Conditions": [
+            {
+              "MutagenObjectType": "ConditionFloat",
+              "Unknown1": "0x128136",
+              "Data": {
+                "MutagenObjectType": "FunctionConditionData",
+                "Function": "IsWeaponInList",
+                "ParameterOneRecord": "000822:ImmersiveLegendaryMutations.esp",
+                "ParameterOneNumber": 33556514
+              }
+            }
+          ]
+        }
+      ],
+      "PerkEntryID": 1,
+      "EntryPoint": "ModWeaponAttackDamage",
+      "PerkConditionTabCount": 3,
+      "Modification": "Multiply",
+      "Value": 0.0
+    }
+  ],
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

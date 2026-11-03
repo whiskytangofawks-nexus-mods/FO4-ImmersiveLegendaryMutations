@@ -1,0 +1,21 @@
+{
+  "FormKey": "1FE6B6:Fallout4.esm",
+  "VersionControl": 11624,
+  "EditorID": "AbLegendaryPoison",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Legendary"
+  },
+  "EquipmentType": "013F44:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Type": "Ability",
+  "Effects": [
+    {
+      "BaseEffect": "00002C:ImmersiveLegendaryMutations.esp",
+      "Data": {}
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "FormKey": "000816:ImmersiveLegendaryMutations.esp",
+  "EditorID": "ilm_ChewedJet",
+  "ObjectBounds": {
+    "First": "-1, -4, 0",
+    "Second": "1, 3, 3"
+  },
+  "PreviewTransform": "248D61:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Chewed Contaminated Jet Inhaler"
+  },
+  "Model": {
+    "File": "Props\\Jet.nif",
+    "Data": "0x04000000040000000000000002000000000000004CC9AD7864647300B7D70CE195A5AB1B64647300B7D70CE18B4C7EFB64647300B7D70CE124389F9F646473001CDB88C5"
+  },
+  "Value": 5,
+  "Weight": 0.1,
+  "Components": [
+    {
+      "Component": "01FAB3:Fallout4.esm",
+      "Count": 1
+    }
+  ]
+}

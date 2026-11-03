@@ -1,0 +1,41 @@
+{
+  "FormKey": "1FE6B3:Fallout4.esm",
+  "VersionControl": 11621,
+  "EditorID": "LegendaryPoisonEffect",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "GiveItem",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "lvlItemToAdd",
+            "Object": "00003D:ImmersiveLegendaryMutations.esp"
+          }
+        ]
+      }
+    ]
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Poison Damage"
+  },
+  "Flags": [
+    "FXPersist",
+    "NoDeathDispel"
+  ],
+  "HitShader": "06F123:Fallout4.esm",
+  "Archetype": {
+    "MutagenObjectType": "MagicEffectArchetype",
+    "Type": "Script"
+  },
+  "CastType": "FireAndForget",
+  "DualCastScale": 1.0,
+  "PerkToApply": "1FE6B2:Fallout4.esm",
+  "CastingSoundLevel": "Normal",
+  "Sounds": [],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  }
+}

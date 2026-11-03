@@ -1,0 +1,24 @@
+{
+  "FormKey": "00081A:ImmersiveLegendaryMutations.esp",
+  "EditorID": "LLI_mutantSuicideBomb",
+  "MaxCount": 0,
+  "Flags": [
+    "UseAll"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0E6B2E:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "14245D:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

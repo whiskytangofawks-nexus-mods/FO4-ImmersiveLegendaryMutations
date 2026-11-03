@@ -1,0 +1,17 @@
+{
+  "FormKey": "000819:ImmersiveLegendaryMutations.esp",
+  "EditorID": "LLI_RobotStimpak",
+  "MaxCount": 0,
+  "Flags": [
+    "UseAll"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000818:ImmersiveLegendaryMutations.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

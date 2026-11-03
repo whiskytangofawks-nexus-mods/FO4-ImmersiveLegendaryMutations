@@ -1,0 +1,313 @@
+{
+  "FormKey": "00001A:ImmersiveLegendaryMutations.esp",
+  "VersionControl": 11628,
+  "EditorID": "LegendaryFireAttack",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Fire Attack"
+  },
+  "EquipmentType": "013F44:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CastType": "FireAndForget",
+  "TargetType": "Touch",
+  "Effects": [
+    {
+      "BaseEffect": "084A4F:Fallout4.esm",
+      "Data": {
+        "Magnitude": 4.0,
+        "Duration": 10
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "LessThanOrEqualTo",
+          "Unknown1": "0x128136",
+          "ComparisonValue": 10.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Target",
+            "Function": "GetLevel"
+          }
+        }
+      ]
+    },
+    {
+      "BaseEffect": "084A4F:Fallout4.esm",
+      "Data": {
+        "Magnitude": 5.0,
+        "Duration": 10
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "GreaterThan",
+          "Unknown1": "0x128136",
+          "ComparisonValue": 10.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Target",
+            "Function": "GetLevel"
+          }
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "LessThanOrEqualTo",
+          "Unknown1": "0x128136",
+          "ComparisonValue": 15.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Target",
+            "Function": "GetLevel"
+          }
+        }
+      ]
+    },
+    {
+      "BaseEffect": "084A4F:Fallout4.esm",
+      "Data": {
+        "Magnitude": 6.0,
+        "Duration": 10
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "GreaterThan",
+          "Unknown1": "0x128136",
+          "ComparisonValue": 15.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Target",
+            "Function": "GetLevel"
+          }
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "LessThanOrEqualTo",
+          "Unknown1": "0x128136",
+          "ComparisonValue": 20.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Target",
+            "Function": "GetLevel"
+          }
+        }
+      ]
+    },
+    {
+      "BaseEffect": "084A4F:Fallout4.esm",
+      "Data": {
+        "Magnitude": 7.0,
+        "Duration": 10
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "GreaterThan",
+          "Unknown1": "0x128136",
+          "ComparisonValue": 20.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Target",
+            "Function": "GetLevel"
+          }
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "LessThanOrEqualTo",
+          "Unknown1": "0x128136",
+          "ComparisonValue": 30.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Target",
+            "Function": "GetLevel"
+          }
+        }
+      ]
+    },
+    {
+      "BaseEffect": "084A4F:Fallout4.esm",
+      "Data": {
+        "Magnitude": 8.0,
+        "Duration": 10
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "GreaterThan",
+          "Unknown1": "0x128136",
+          "ComparisonValue": 30.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Target",
+            "Function": "GetLevel"
+          }
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "LessThanOrEqualTo",
+          "Unknown1": "0x128136",
+          "ComparisonValue": 40.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Target",
+            "Function": "GetLevel"
+          }
+        }
+      ]
+    },
+    {
+      "BaseEffect": "084A4F:Fallout4.esm",
+      "Data": {
+        "Magnitude": 9.0,
+        "Duration": 10
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "GreaterThan",
+          "Unknown1": "0x128136",
+          "ComparisonValue": 40.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Target",
+            "Function": "GetLevel"
+          }
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "LessThanOrEqualTo",
+          "Unknown1": "0x128136",
+          "ComparisonValue": 50.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Target",
+            "Function": "GetLevel"
+          }
+        }
+      ]
+    },
+    {
+      "BaseEffect": "084A4F:Fallout4.esm",
+      "Data": {
+        "Magnitude": 10.0,
+        "Duration": 10
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "GreaterThan",
+          "Unknown1": "0x128136",
+          "ComparisonValue": 50.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Target",
+            "Function": "GetLevel"
+          }
+        }
+      ]
+    },
+    {
+      "BaseEffect": "084A4F:Fallout4.esm",
+      "Data": {
+        "Magnitude": 11.0,
+        "Duration": 10
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "GreaterThan",
+          "Unknown1": "0x128136",
+          "ComparisonValue": 60.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Target",
+            "Function": "GetLevel"
+          }
+        }
+      ]
+    },
+    {
+      "BaseEffect": "084A4F:Fallout4.esm",
+      "Data": {
+        "Magnitude": 12.0,
+        "Duration": 10
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "GreaterThan",
+          "Unknown1": "0x128136",
+          "ComparisonValue": 70.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Target",
+            "Function": "GetLevel"
+          }
+        }
+      ]
+    },
+    {
+      "BaseEffect": "084A4F:Fallout4.esm",
+      "Data": {
+        "Magnitude": 13.0,
+        "Duration": 10
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "GreaterThan",
+          "Unknown1": "0x128136",
+          "ComparisonValue": 80.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Target",
+            "Function": "GetLevel"
+          }
+        }
+      ]
+    },
+    {
+      "BaseEffect": "084A4F:Fallout4.esm",
+      "Data": {
+        "Magnitude": 14.0,
+        "Duration": 10
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "GreaterThan",
+          "Unknown1": "0x128136",
+          "ComparisonValue": 90.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Target",
+            "Function": "GetLevel"
+          }
+        }
+      ]
+    },
+    {
+      "BaseEffect": "084A4F:Fallout4.esm",
+      "Data": {
+        "Magnitude": 15.0,
+        "Duration": 10
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "GreaterThan",
+          "Unknown1": "0x128136",
+          "ComparisonValue": 100.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "Target",
+            "Function": "GetLevel"
+          }
+        }
+      ]
+    }
+  ]
+}

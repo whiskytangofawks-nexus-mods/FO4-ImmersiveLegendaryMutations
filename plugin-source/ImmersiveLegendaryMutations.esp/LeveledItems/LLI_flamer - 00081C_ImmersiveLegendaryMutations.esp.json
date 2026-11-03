@@ -1,0 +1,17 @@
+{
+  "FormKey": "00081C:ImmersiveLegendaryMutations.esp",
+  "EditorID": "LLI_flamer",
+  "MaxCount": 0,
+  "Flags": [
+    "UseAll"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0E5881:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "FormKey": "00004A:ImmersiveLegendaryMutations.esp",
+  "EditorID": "ilm_animalHealFX",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "setLevelAV",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ilm_actorLevel",
+            "Object": "00002D:ImmersiveLegendaryMutations.esp"
+          }
+        ]
+      },
+      {
+        "Name": "GiveItem",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "lvlItemToAdd",
+            "Object": "000054:ImmersiveLegendaryMutations.esp"
+          }
+        ]
+      }
+    ]
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Restore Health FX"
+  },
+  "Flags": [
+    "NoMagnitude",
+    "NoArea",
+    "FXPersist",
+    "HideInUI"
+  ],
+  "HitShader": "22579E:Fallout4.esm",
+  "Archetype": {
+    "MutagenObjectType": "MagicEffectArchetype",
+    "Type": "Script"
+  },
+  "CastType": "FireAndForget",
+  "DualCastScale": 1.0,
+  "CastingSoundLevel": "Normal",
+  "Sounds": []
+}

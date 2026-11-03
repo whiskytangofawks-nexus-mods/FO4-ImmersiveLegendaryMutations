@@ -1,0 +1,42 @@
+{
+  "FormKey": "000041:ImmersiveLegendaryMutations.esp",
+  "EditorID": "ilm_animalFortifyResistEnergy",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "GiveItem",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "lvlItemToAdd",
+            "Object": "00003B:ImmersiveLegendaryMutations.esp"
+          }
+        ]
+      }
+    ]
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Fortify Energy Resist"
+  },
+  "Flags": [
+    "Recover",
+    "NoArea",
+    "FXPersist",
+    "Painless",
+    "NoDeathDispel"
+  ],
+  "HitShader": "00000D:ImmersiveLegendaryMutations.esp",
+  "Archetype": {
+    "MutagenObjectType": "MagicEffectPeakValueModArchetype",
+    "ActorValue": "0002EB:Fallout4.esm"
+  },
+  "CastType": "FireAndForget",
+  "DualCastScale": 1.0,
+  "CastingSoundLevel": "Normal",
+  "Sounds": [],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  }
+}

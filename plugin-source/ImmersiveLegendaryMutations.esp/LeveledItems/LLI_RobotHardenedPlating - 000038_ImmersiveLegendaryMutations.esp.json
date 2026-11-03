@@ -1,0 +1,38 @@
+{
+  "FormKey": "000038:ImmersiveLegendaryMutations.esp",
+  "EditorID": "LLI_RobotHardenedPlating",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000032:ImmersiveLegendaryMutations.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000032:ImmersiveLegendaryMutations.esp",
+        "Count": 1,
+        "ChanceNone": 0.5
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000032:ImmersiveLegendaryMutations.esp",
+        "Count": 1,
+        "ChanceNone": 0.5
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000032:ImmersiveLegendaryMutations.esp",
+        "Count": 1,
+        "ChanceNone": 0.5
+      }
+    }
+  ]
+}
