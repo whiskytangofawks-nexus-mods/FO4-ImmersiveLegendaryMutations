@@ -5,19 +5,9 @@
 !/plugin-source/
 !/plugin-source/**
 !/Immersive\ Legendary\ Mutations.manifest.json
-/Scripts/AbLegendaryScript.pex
-/Scripts/GiveItem.pex
-/Scripts/Source/User/AbLegendaryScript.psc
-/Scripts/Source/User/GiveItem.psc
-/Scripts/Source/User/setLevelAV.psc
-/Scripts/Source/User/setNpcScale.psc
-/Scripts/setLevelAV.pex
-/Scripts/setNpcScale.pex
-/meshes/effects/shaderparticles/BlueRobotSheildFXSP.nif
-/meshes/effects/shaderparticles/GreenMistFX.nif
-/textures/DX/FleshFX/DX_Dragon.dds
-/textures/DX/FleshFX/DX_Ebony.dds
-/textures/DX/FleshFX/DX_Iron.dds
-/textures/DX/FleshFX/DX_Iron_green.dds
-/textures/DX/FleshFX/DX_Oak.dds
-/textures/DX/FleshFX/DX_Stone.dds
+!/Scripts/
+!/Scripts/**
+!/meshes/
+!/meshes/**
+!/textures/
+!/textures/**
