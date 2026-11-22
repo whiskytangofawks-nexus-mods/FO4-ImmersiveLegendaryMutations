@@ -17,7 +17,6 @@
         {
           "MutagenObjectType": "ConditionFloat",
           "CompareOperator": "NotEqualTo",
-          "Unknown1": "0x128136",
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
             "Function": "GetCombatState"
@@ -25,7 +24,6 @@
         },
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0x128136",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",

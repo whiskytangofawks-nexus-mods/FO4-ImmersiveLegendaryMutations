@@ -8,13 +8,8 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "LegendaryPowerUp",
-            "Object": "1FA245:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "LegendaryPowerUpMsg",
-            "Object": "1FA247:Fallout4.esm"
+            "Name": "Health",
+            "Object": "0002D4:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptFloatProperty",
@@ -23,8 +18,13 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "Health",
-            "Object": "0002D4:Fallout4.esm"
+            "Name": "LegendaryPowerUp",
+            "Object": "1FA245:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "LegendaryPowerUpMsg",
+            "Object": "1FA247:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",

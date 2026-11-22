@@ -5,11 +5,14 @@
     "Flags": [
       "Small"
     ],
-    "Stats": {
-      "NextFormID": 2084
-    },
     "Author": "WhiskyTangoFox",
     "Description": "Reworks how Legendary Mutations work",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      }
+    ],
     "INTV": "0x01000000",
     "INCC": 0
   }

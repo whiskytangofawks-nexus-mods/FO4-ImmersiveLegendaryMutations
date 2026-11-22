@@ -4,22 +4,22 @@
   "VirtualMachineAdapter": {
     "Scripts": [
       {
-        "Name": "setLevelAV",
-        "Properties": [
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "ilm_actorLevel",
-            "Object": "00002D:ImmersiveLegendaryMutations.esp"
-          }
-        ]
-      },
-      {
         "Name": "GiveItem",
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "lvlItemToAdd",
             "Object": "000054:ImmersiveLegendaryMutations.esp"
+          }
+        ]
+      },
+      {
+        "Name": "setLevelAV",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ilm_actorLevel",
+            "Object": "00002D:ImmersiveLegendaryMutations.esp"
           }
         ]
       }

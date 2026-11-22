@@ -8,6 +8,11 @@
         "Name": "AbLegendaryScript",
         "Properties": [
           {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Health",
+            "Object": "0002D4:Fallout4.esm"
+          },
+          {
             "MutagenObjectType": "ScriptObjectListProperty",
             "Name": "LegendaryPowerUps",
             "Objects": [
@@ -43,17 +48,12 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "Health",
-            "Object": "0002D4:Fallout4.esm"
+            "Name": "PowerUpSound",
+            "Object": "214B82:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptBoolProperty",
             "Name": "PoweredUp"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "PowerUpSound",
-            "Object": "214B82:Fallout4.esm"
           }
         ]
       }

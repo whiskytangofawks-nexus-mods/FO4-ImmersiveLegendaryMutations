@@ -23,7 +23,6 @@
             {
               "MutagenObjectType": "ConditionFloat",
               "CompareOperator": "LessThan",
-              "Unknown1": "0x128136",
               "ComparisonValue": 1.0,
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
@@ -39,7 +38,6 @@
           "Conditions": [
             {
               "MutagenObjectType": "ConditionFloat",
-              "Unknown1": "0x128136",
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
                 "Function": "HasKeyword",
@@ -52,7 +50,6 @@
               "Flags": [
                 "OR"
               ],
-              "Unknown1": "0x128136",
               "ComparisonValue": 1.0,
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
@@ -66,7 +63,6 @@
               "Flags": [
                 "OR"
               ],
-              "Unknown1": "0x128136",
               "ComparisonValue": 1.0,
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
@@ -80,7 +76,6 @@
               "Flags": [
                 "OR"
               ],
-              "Unknown1": "0x128136",
               "ComparisonValue": 1.0,
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
@@ -108,7 +103,6 @@
             {
               "MutagenObjectType": "ConditionFloat",
               "CompareOperator": "LessThan",
-              "Unknown1": "0x128136",
               "ComparisonValue": 1.0,
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
@@ -124,7 +118,6 @@
           "Conditions": [
             {
               "MutagenObjectType": "ConditionFloat",
-              "Unknown1": "0x128136",
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
                 "Function": "HasKeyword",
@@ -134,7 +127,6 @@
             },
             {
               "MutagenObjectType": "ConditionFloat",
-              "Unknown1": "0x128136",
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
                 "Function": "HasKeyword",
@@ -144,7 +136,6 @@
             },
             {
               "MutagenObjectType": "ConditionFloat",
-              "Unknown1": "0x128136",
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
                 "Function": "HasKeyword",
@@ -154,7 +145,6 @@
             },
             {
               "MutagenObjectType": "ConditionFloat",
-              "Unknown1": "0x128136",
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
                 "Function": "HasKeyword",

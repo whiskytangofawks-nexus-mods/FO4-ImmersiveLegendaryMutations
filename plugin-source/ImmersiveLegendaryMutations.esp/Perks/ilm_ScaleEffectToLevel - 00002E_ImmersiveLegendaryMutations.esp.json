@@ -22,13 +22,12 @@
           "Conditions": [
             {
               "MutagenObjectType": "ConditionFloat",
-              "Unknown1": "0x128136",
               "ComparisonValue": 1.0,
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
                 "Function": "HasKeyword",
                 "ParameterOneRecord": "00002F:ImmersiveLegendaryMutations.esp",
-                "ParameterOneNumber": 33554479
+                "ParameterOneNumber": 16777263
               }
             }
           ]

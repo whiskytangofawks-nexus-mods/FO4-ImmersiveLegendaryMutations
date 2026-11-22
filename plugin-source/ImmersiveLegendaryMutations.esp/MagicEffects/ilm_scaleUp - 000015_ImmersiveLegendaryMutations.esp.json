@@ -9,11 +9,6 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptFloatProperty",
-            "Name": "stepSize",
-            "Data": 0.1
-          },
-          {
-            "MutagenObjectType": "ScriptFloatProperty",
             "Name": "finalScale",
             "Data": 1.5
           },
@@ -21,6 +16,11 @@
             "MutagenObjectType": "ScriptFloatProperty",
             "Name": "secondsDelay",
             "Data": 0.25
+          },
+          {
+            "MutagenObjectType": "ScriptFloatProperty",
+            "Name": "stepSize",
+            "Data": 0.1
           }
         ]
       }

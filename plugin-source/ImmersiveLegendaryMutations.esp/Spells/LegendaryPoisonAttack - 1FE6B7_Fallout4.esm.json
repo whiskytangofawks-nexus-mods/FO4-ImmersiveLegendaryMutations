@@ -24,7 +24,6 @@
         {
           "MutagenObjectType": "ConditionFloat",
           "CompareOperator": "LessThanOrEqualTo",
-          "Unknown1": "0x128136",
           "ComparisonValue": 10.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -44,7 +43,6 @@
         {
           "MutagenObjectType": "ConditionFloat",
           "CompareOperator": "GreaterThan",
-          "Unknown1": "0x128136",
           "ComparisonValue": 10.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -55,7 +53,6 @@
         {
           "MutagenObjectType": "ConditionFloat",
           "CompareOperator": "LessThanOrEqualTo",
-          "Unknown1": "0x128136",
           "ComparisonValue": 15.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -75,7 +72,6 @@
         {
           "MutagenObjectType": "ConditionFloat",
           "CompareOperator": "GreaterThan",
-          "Unknown1": "0x128136",
           "ComparisonValue": 15.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -86,7 +82,6 @@
         {
           "MutagenObjectType": "ConditionFloat",
           "CompareOperator": "LessThanOrEqualTo",
-          "Unknown1": "0x128136",
           "ComparisonValue": 20.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -106,7 +101,6 @@
         {
           "MutagenObjectType": "ConditionFloat",
           "CompareOperator": "GreaterThan",
-          "Unknown1": "0x128136",
           "ComparisonValue": 20.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -117,7 +111,6 @@
         {
           "MutagenObjectType": "ConditionFloat",
           "CompareOperator": "LessThanOrEqualTo",
-          "Unknown1": "0x128136",
           "ComparisonValue": 30.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -137,7 +130,6 @@
         {
           "MutagenObjectType": "ConditionFloat",
           "CompareOperator": "GreaterThan",
-          "Unknown1": "0x128136",
           "ComparisonValue": 30.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -148,7 +140,6 @@
         {
           "MutagenObjectType": "ConditionFloat",
           "CompareOperator": "LessThanOrEqualTo",
-          "Unknown1": "0x128136",
           "ComparisonValue": 40.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -168,7 +159,6 @@
         {
           "MutagenObjectType": "ConditionFloat",
           "CompareOperator": "GreaterThan",
-          "Unknown1": "0x128136",
           "ComparisonValue": 40.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -179,7 +169,6 @@
         {
           "MutagenObjectType": "ConditionFloat",
           "CompareOperator": "LessThanOrEqualTo",
-          "Unknown1": "0x128136",
           "ComparisonValue": 50.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -199,7 +188,6 @@
         {
           "MutagenObjectType": "ConditionFloat",
           "CompareOperator": "GreaterThan",
-          "Unknown1": "0x128136",
           "ComparisonValue": 50.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -219,7 +207,6 @@
         {
           "MutagenObjectType": "ConditionFloat",
           "CompareOperator": "GreaterThan",
-          "Unknown1": "0x128136",
           "ComparisonValue": 60.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -239,7 +226,6 @@
         {
           "MutagenObjectType": "ConditionFloat",
           "CompareOperator": "GreaterThan",
-          "Unknown1": "0x128136",
           "ComparisonValue": 70.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -259,7 +245,6 @@
         {
           "MutagenObjectType": "ConditionFloat",
           "CompareOperator": "GreaterThan",
-          "Unknown1": "0x128136",
           "ComparisonValue": 80.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -279,7 +264,6 @@
         {
           "MutagenObjectType": "ConditionFloat",
           "CompareOperator": "GreaterThan",
-          "Unknown1": "0x128136",
           "ComparisonValue": 90.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -299,7 +283,6 @@
         {
           "MutagenObjectType": "ConditionFloat",
           "CompareOperator": "GreaterThan",
-          "Unknown1": "0x128136",
           "ComparisonValue": 100.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",

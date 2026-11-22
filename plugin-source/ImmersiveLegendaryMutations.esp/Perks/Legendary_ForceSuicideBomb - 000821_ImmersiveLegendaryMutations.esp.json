@@ -19,12 +19,11 @@
           "Conditions": [
             {
               "MutagenObjectType": "ConditionFloat",
-              "Unknown1": "0x128136",
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
                 "Function": "IsWeaponInList",
                 "ParameterOneRecord": "000822:ImmersiveLegendaryMutations.esp",
-                "ParameterOneNumber": 33556514
+                "ParameterOneNumber": 16779298
               }
             }
           ]

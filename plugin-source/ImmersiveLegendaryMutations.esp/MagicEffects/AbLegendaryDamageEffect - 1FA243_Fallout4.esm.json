@@ -27,13 +27,13 @@
             "Object": "1FA247:Fallout4.esm"
           },
           {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "PoweredUp"
-          },
-          {
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "PowerUpSound",
             "Object": "214B82:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "PoweredUp"
           }
         ]
       }

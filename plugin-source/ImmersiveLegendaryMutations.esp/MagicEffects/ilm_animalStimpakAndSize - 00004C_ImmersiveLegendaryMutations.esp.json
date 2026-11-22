@@ -4,6 +4,16 @@
   "VirtualMachineAdapter": {
     "Scripts": [
       {
+        "Name": "GiveItem",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "lvlItemToAdd",
+            "Object": "000051:ImmersiveLegendaryMutations.esp"
+          }
+        ]
+      },
+      {
         "Name": "setNpcScale",
         "Properties": [
           {
@@ -20,16 +30,6 @@
             "MutagenObjectType": "ScriptFloatProperty",
             "Name": "stepSize",
             "Data": 0.1
-          }
-        ]
-      },
-      {
-        "Name": "GiveItem",
-        "Properties": [
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "lvlItemToAdd",
-            "Object": "000051:ImmersiveLegendaryMutations.esp"
           }
         ]
       }
@@ -54,7 +54,6 @@
   "Conditions": [
     {
       "MutagenObjectType": "ConditionFloat",
-      "Unknown1": "0x000000",
       "Data": {
         "MutagenObjectType": "FunctionConditionData",
         "Function": "GetIsRace",

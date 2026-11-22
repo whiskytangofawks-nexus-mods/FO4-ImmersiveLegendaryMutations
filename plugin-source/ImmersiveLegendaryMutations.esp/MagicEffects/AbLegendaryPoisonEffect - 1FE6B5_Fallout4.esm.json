@@ -8,6 +8,16 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Health",
+            "Object": "0002D4:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptFloatProperty",
+            "Name": "HealthThreshhold",
+            "Data": 0.5
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "LegendaryPowerUp",
             "Object": "1FE6B4:Fallout4.esm"
           },
@@ -20,16 +30,6 @@
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "PowerUpSound",
             "Object": "214B82:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "Health",
-            "Object": "0002D4:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptFloatProperty",
-            "Name": "HealthThreshhold",
-            "Data": 0.5
           },
           {
             "MutagenObjectType": "ScriptBoolProperty",
