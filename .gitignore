@@ -11,3 +11,5 @@
 !/meshes/**
 !/textures/
 !/textures/**
+!/.github/
+!/.github/**
